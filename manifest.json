@@ -1,0 +1,361 @@
+{
+ "generated": 1798270088340,
+ "files": {
+  "b95b9feaa6ddb70c": {
+   "f": "files/b95b9feaa6ddb70c.json.gz",
+   "t": 1798269787788,
+   "n": 32,
+   "raw": 8554419,
+   "gz": 1801084,
+   "label": "Grenzen der Bundesländer und Wiener Bezirke"
+  },
+  "2b1e0b38bd1b6fff": {
+   "f": "files/2b1e0b38bd1b6fff.json.gz",
+   "t": 1798269787449,
+   "n": 1685,
+   "raw": 2128615,
+   "gz": 462202,
+   "label": "Spitäler, Heime und Ambulanzen"
+  },
+  "12495ada893796fb": {
+   "f": "files/12495ada893796fb.json.gz",
+   "t": 1798269789355,
+   "n": 8432,
+   "raw": 3496120,
+   "gz": 537942,
+   "label": "Arztpraxen in ganz Österreich"
+  },
+  "057f7e625565035d": {
+   "f": "files/057f7e625565035d.json.gz",
+   "t": 1798269789748,
+   "n": 3563,
+   "raw": 1289853,
+   "gz": 230131,
+   "label": "Zahnärzt*innen und Apotheken"
+  },
+  "3f68179305285cb4": {
+   "f": "files/3f68179305285cb4.json.gz",
+   "t": 1798269795907,
+   "n": 93,
+   "raw": 18511761,
+   "gz": 3959742,
+   "label": "Politische Bezirke"
+  },
+  "6acfac337f92cd21": {
+   "f": "files/6acfac337f92cd21.json.gz",
+   "t": 1798269792651,
+   "n": 10961,
+   "raw": 8239543,
+   "gz": 1765268,
+   "label": "Bildung"
+  },
+  "1b7c5980695f2c91": {
+   "f": "files/1b7c5980695f2c91.json.gz",
+   "t": 1798269795315,
+   "n": 1747,
+   "raw": 750585,
+   "gz": 139836,
+   "label": "Bahn & Flug (1/2)"
+  },
+  "c3ae2ca283740b67": {
+   "f": "files/c3ae2ca283740b67.json.gz",
+   "t": 1798269800646,
+   "n": 29288,
+   "raw": 29121429,
+   "gz": 3504021,
+   "label": "Bahn & Flug (2/2)"
+  },
+  "9caa163eeff7054f": {
+   "f": "files/9caa163eeff7054f.json.gz",
+   "t": 1798269850505,
+   "n": 4133,
+   "raw": 4242434,
+   "gz": 1007334,
+   "label": "Sport, Freizeit & Skigebiete (1/2)"
+  },
+  "6886195be6cec105": {
+   "f": "files/6886195be6cec105.json.gz",
+   "t": 1798269802512,
+   "n": 2702,
+   "raw": 1738689,
+   "gz": 394280,
+   "label": "Sport, Freizeit & Skigebiete (2/2)"
+  },
+  "1a0e24893147610b": {
+   "f": "files/1a0e24893147610b.json.gz",
+   "t": 1798269804027,
+   "n": 4640,
+   "raw": 934168,
+   "gz": 149992,
+   "label": "Telekommunikation (1/3)"
+  },
+  "bdce6634740caf75": {
+   "f": "files/bdce6634740caf75.json.gz",
+   "t": 1798269804750,
+   "n": 87,
+   "raw": 71993,
+   "gz": 15557,
+   "label": "Telekommunikation (2/3)"
+  },
+  "28bcd2c420989a0b": {
+   "f": "files/28bcd2c420989a0b.json.gz",
+   "t": 1798269806442,
+   "n": 1712,
+   "raw": 1492485,
+   "gz": 329929,
+   "label": "Telekommunikation (3/3)"
+  },
+  "575356e08beee252": {
+   "f": "files/575356e08beee252.json.gz",
+   "t": 1798269875897,
+   "n": 8728,
+   "raw": 5014017,
+   "gz": 982971,
+   "label": "Verwaltung & Sicherheit"
+  },
+  "b023aea4ad1e5cc1": {
+   "f": "files/b023aea4ad1e5cc1.json.gz",
+   "t": 1798269853032,
+   "n": 7386,
+   "raw": 3828562,
+   "gz": 732485,
+   "label": "Energie (1/3)"
+  },
+  "5729a3dd323b6044": {
+   "f": "files/5729a3dd323b6044.json.gz",
+   "t": 1798269855515,
+   "n": 5288,
+   "raw": 4289048,
+   "gz": 868818,
+   "label": "Energie (2/3)"
+  },
+  "6a7d15a8e6ec1a76": {
+   "f": "files/6a7d15a8e6ec1a76.json.gz",
+   "t": 1798269856862,
+   "n": 857,
+   "raw": 365135,
+   "gz": 66519,
+   "label": "Energie (3/3)"
+  },
+  "bf4325318ff91602": {
+   "f": "files/bf4325318ff91602.json.gz",
+   "t": 1798269858592,
+   "n": 2246,
+   "raw": 1519041,
+   "gz": 363231,
+   "label": "Kultur"
+  },
+  "106e27bb40366c9c": {
+   "f": "files/106e27bb40366c9c.json.gz",
+   "t": 1798269862429,
+   "n": 61342,
+   "raw": 14809275,
+   "gz": 1595973,
+   "label": "Öffis & Sharing (1/2)"
+  },
+  "90a25b6609468090": {
+   "f": "files/90a25b6609468090.json.gz",
+   "t": 1798269864082,
+   "n": 1832,
+   "raw": 1118149,
+   "gz": 204550,
+   "label": "Öffis & Sharing (2/2)"
+  },
+  "258dbe5d3dc897ac": {
+   "f": "files/258dbe5d3dc897ac.json.gz",
+   "t": 1798269867001,
+   "n": 16984,
+   "raw": 11743694,
+   "gz": 1569310,
+   "label": "Straße & Auto (1/2)"
+  },
+  "28f0089a14aa6237": {
+   "f": "files/28f0089a14aa6237.json.gz",
+   "t": 1798269869865,
+   "n": 14916,
+   "raw": 6417738,
+   "gz": 1136868,
+   "label": "Straße & Auto (2/2)"
+  },
+  "ac67e1ed5ab5f2bc": {
+   "f": "files/ac67e1ed5ab5f2bc.json.gz",
+   "t": 1798269871329,
+   "n": 3339,
+   "raw": 1269284,
+   "gz": 221486,
+   "label": "Notfall & Rettung"
+  },
+  "03c1f40f3a65edfd": {
+   "f": "files/03c1f40f3a65edfd.json.gz",
+   "t": 1798269873532,
+   "n": 4058,
+   "raw": 2950849,
+   "gz": 653595,
+   "label": "Wasser & Abfall (1/2)"
+  },
+  "f59813c9679bd3ba": {
+   "f": "files/f59813c9679bd3ba.json.gz",
+   "t": 1798269875236,
+   "n": 8501,
+   "raw": 1363050,
+   "gz": 215320,
+   "label": "Wasser & Abfall (2/2)"
+  },
+  "bf16526dffe756ef": {
+   "f": "files/bf16526dffe756ef.json.gz",
+   "t": 1798269877781,
+   "n": 15820,
+   "raw": 7492749,
+   "gz": 1394762,
+   "label": "Nahversorgung & Geld"
+  },
+  "c019678ab30fb522": {
+   "f": "files/c019678ab30fb522.json.gz",
+   "t": 1798269902354,
+   "n": 6817,
+   "raw": 5313564,
+   "gz": 1146018,
+   "label": "Tourismus & Natur (1/6)"
+  },
+  "f865e6f9700c31ae": {
+   "f": "files/f865e6f9700c31ae.json.gz",
+   "t": 1798269945317,
+   "n": 7642,
+   "raw": 2823490,
+   "gz": 649177,
+   "label": "Tourismus & Natur (2/6)"
+  },
+  "c656341019d8b082": {
+   "f": "files/c656341019d8b082.json.gz",
+   "t": 1798269904083,
+   "n": 171,
+   "raw": 215656,
+   "gz": 54510,
+   "label": "Tourismus & Natur (3/6)"
+  },
+  "bdcd6c0a35f099f4": {
+   "f": "files/bdcd6c0a35f099f4.json.gz",
+   "t": 1798269907254,
+   "n": 15917,
+   "raw": 2675782,
+   "gz": 558677,
+   "label": "Tourismus & Natur (4/6)"
+  },
+  "3409d873dfd0f813": {
+   "f": "files/3409d873dfd0f813.json.gz",
+   "t": 1798269916138,
+   "n": 10,
+   "raw": 1324580,
+   "gz": 285366,
+   "label": "Tourismus & Natur (5/6)"
+  },
+  "4bc71fa461ba07bf": {
+   "f": "files/4bc71fa461ba07bf.json.gz",
+   "t": 1798269919811,
+   "n": 16987,
+   "raw": 11768213,
+   "gz": 2574246,
+   "label": "Tourismus & Natur (6/6)"
+  },
+  "833752c6e02ab551": {
+   "f": "files/833752c6e02ab551.json.gz",
+   "t": 1798269924295,
+   "n": 24825,
+   "raw": 16503256,
+   "gz": 3391202,
+   "label": "Gemeinschaft & Religion (1/2)"
+  },
+  "102f696cec39ae2a": {
+   "f": "files/102f696cec39ae2a.json.gz",
+   "t": 1798269926867,
+   "n": 3284,
+   "raw": 2932177,
+   "gz": 662099,
+   "label": "Gemeinschaft & Religion (2/2)"
+  },
+  "eb0f43d1b5d7d507": {
+   "f": "files/eb0f43d1b5d7d507.json.gz",
+   "t": 1798269932042,
+   "n": 3655,
+   "raw": 13366239,
+   "gz": 3154081,
+   "label": "Topographie & Gewässer (1/3)"
+  },
+  "b728886fdfacf258": {
+   "f": "files/b728886fdfacf258.json.gz",
+   "t": 1798270030974,
+   "n": 2133,
+   "raw": 8594427,
+   "gz": 1907289,
+   "label": "Topographie & Gewässer (2/3)"
+  },
+  "932c7a19d6787821": {
+   "f": "files/932c7a19d6787821.json.gz",
+   "t": 1798270026329,
+   "n": 8120,
+   "raw": 1237118,
+   "gz": 248378,
+   "label": "Topographie & Gewässer (3/3)"
+  },
+  "82a338c77fec08ac": {
+   "f": "files/82a338c77fec08ac.json.gz",
+   "t": 1798270028376,
+   "n": 4147,
+   "raw": 3525178,
+   "gz": 784925,
+   "label": "Wirtschaft & Industrie (1/3)"
+  },
+  "ea932899a8baa4b2": {
+   "f": "files/ea932899a8baa4b2.json.gz",
+   "t": 1798270031204,
+   "n": 3891,
+   "raw": 4838099,
+   "gz": 1091339,
+   "label": "Wirtschaft & Industrie (2/3)"
+  },
+  "f4ac1504b3af81da": {
+   "f": "files/f4ac1504b3af81da.json.gz",
+   "t": 1798270034925,
+   "n": 9879,
+   "raw": 10374712,
+   "gz": 2423047,
+   "label": "Wirtschaft & Industrie (3/3)"
+  },
+  "57c4e79abf83bc3e": {
+   "f": "files/57c4e79abf83bc3e.json.gz",
+   "t": 1798270088224,
+   "n": 47411,
+   "raw": 39611257,
+   "gz": 7957524,
+   "label": "Land- & Forstwirtschaft (1/2)"
+  },
+  "ce60d9379760e9ac": {
+   "f": "files/ce60d9379760e9ac.json.gz",
+   "t": 1798270036212,
+   "n": 1544,
+   "raw": 288517,
+   "gz": 59866,
+   "label": "Land- & Forstwirtschaft (2/2)"
+  },
+  "ac06b562cbedb87b": {
+   "f": "files/ac06b562cbedb87b.json.gz",
+   "t": 1798270038648,
+   "n": 6518,
+   "raw": 5411510,
+   "gz": 997306,
+   "label": "Leitungen & Pipelines (1/2)"
+  },
+  "0717163683d6c7e9": {
+   "f": "files/0717163683d6c7e9.json.gz",
+   "t": 1798270040109,
+   "n": 1338,
+   "raw": 813065,
+   "gz": 145285,
+   "label": "Leitungen & Pipelines (2/2)"
+  }
+ },
+ "failed": [],
+ "count": 44,
+ "ok": 44,
+ "sha": "b195b754f3e5eeccb5daeec7c9e6dab134fe070e"
+}
